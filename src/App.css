@@ -1,42 +1,111 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ===== ROOT APP ===== */
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ===== THEME ===== */
+.app.light {
+  background-color: #ffe4f0;
+  color: #000;
+}
+
+.app.dark {
+  background-color: #2b2b2b;
+  color: #fff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  width: 100%;
+  background-color: #ff69b4;
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-right a,
+.nav-right button {
+  background-color: white;
+  color: #ff69b4;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===== CONTENT (FULL DESKTOP) ===== */
+.container {
+  width: 100%;
+  margin: 0;
+  padding: 24px;
+}
+
+/* ===== GRID ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background-color: #fff0f6;
+  padding: 16px;
+  border-radius: 16px;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* ===== DARK MODE OVERRIDE ===== */
+.app.dark .card {
+  background-color: #3a3a3a;
+  color: white;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* ===== FORM ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.form input,
+.form button {
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
 }
 
-.card {
-  padding: 2em;
+.form button {
+  background-color: #ff69b4;
+  color: white;
+  cursor: pointer;
 }
 
-.read-the-docs {
-  color: #888;
+/* ===== ERROR ===== */
+.error {
+  color: red;
+  text-align: center;
 }

@@ -45,11 +45,11 @@ body {
 
 /* CONTENT */
 .container {
-  max-width: 500px;
-  margin: 30px auto;
-  background: white;
+  width: 100%;
+  max-width: none;
+  margin: 0;
   padding: 24px;
-  border-radius: 20px;
+  box-sizing: border-box;
 }
 
 /* GRID */
@@ -90,4 +90,20 @@ body {
 .error {
   color: red;
   text-align: center;
+}
+
+html.light {
+  background-color: white;
+  color: black;
+}
+
+html.dark {
+  background-color: #121212;
+  color: white;
+}
+
+/* biar teks ikut */
+body {
+  color: inherit;
+  background: inherit;
 }

@@ -8,11 +8,17 @@ export function ThemeProvider({ children }) {
   );
 
   useEffect(() => {
+    // simpan theme
     localStorage.setItem("theme", theme);
+
+    // ⬇️ INI YANG KURANG (WAJIB)
+    document.documentElement.classList.remove("light", "dark");
+    document.documentElement.classList.add(theme);
   }, [theme]);
 
   const toggleTheme = () => {
-    setTheme(theme === "light" ? "dark" : "light");
+    // ⬇️ sedikit dibenerkan (lebih aman)
+    setTheme(prev => (prev === "light" ? "dark" : "light"));
   };
 
   return (

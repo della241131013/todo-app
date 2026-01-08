@@ -3,6 +3,8 @@ import { useTheme } from "./contexts";
 import ProductList from "./pages/ProductList";
 import AddProduct from "./pages/AddProduct";
 import ProductDetail from "./pages/ProductDetail";
+import "./App.css";
+
 
 export default function App() {
   const { theme, toggleTheme } = useTheme();
